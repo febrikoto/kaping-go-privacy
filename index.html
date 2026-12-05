@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy - Kaping-Go</title>
+  <style>
+    :root {
+      --primary: #0f766e;
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --text: #1e293b;
+      --muted: #64748b;
+      --border: #e2e8f0;
+    }
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      padding: 24px 16px;
+    }
+    .container {
+      max-width: 800px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 32px 28px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.04);
+    }
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      flex-wrap: wrap;
+      gap: 16px;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 20px;
+      margin-bottom: 24px;
+    }
+    h1 {
+      font-size: 1.75rem;
+      color: var(--primary);
+      margin-bottom: 4px;
+    }
+    .updated {
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+    .lang-switch {
+      display: flex;
+      gap: 8px;
+    }
+    .lang-btn {
+      padding: 6px 14px;
+      border: 1px solid var(--primary);
+      background: transparent;
+      color: var(--primary);
+      border-radius: 6px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+    .lang-btn.active,
+    .lang-btn:hover {
+      background: var(--primary);
+      color: #ffffff;
+    }
+    h2 {
+      font-size: 1.15rem;
+      color: #0f172a;
+      margin-top: 24px;
+      margin-bottom: 10px;
+    }
+    p {
+      margin-bottom: 12px;
+    }
+    ul {
+      padding-left: 20px;
+      margin-bottom: 14px;
+    }
+    li {
+      margin-bottom: 8px;
+    }
+    .highlight-box {
+      background: #f0fdfa;
+      border-left: 4px solid var(--primary);
+      padding: 12px 16px;
+      border-radius: 0 8px 8px 0;
+      margin: 16px 0;
+      font-size: 0.95rem;
+    }
+    footer {
+      margin-top: 32px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      font-size: 0.85rem;
+      color: var(--muted);
+      text-align: center;
+    }
+    .hidden {
+      display: none;
+    }
+    @media (max-width: 600px) {
+      .container {
+        padding: 24px 18px;
+      }
+      h1 {
+        font-size: 1.45rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div>
+        <h1 id="page-title">Privacy Policy – Kaping-Go</h1>
+        <div class="updated" id="page-updated">Last updated: December 5, 2026</div>
+      </div>
+      <div class="lang-switch">
+        <button class="lang-btn active" id="btn-en" onclick="setLang('en')">English</button>
+        <button class="lang-btn" id="btn-id" onclick="setLang('id')">Indonesia</button>
+      </div>
+    </header>
+
+    <!-- ENGLISH CONTENT -->
+    <main id="content-en">
+      <p>
+        This Privacy Policy describes how <strong>Kaping-Go</strong> ("we", "our", or "us") collects, uses, and protects your personal information when you use our mobile application.
+      </p>
+
+      <h2>1. Information We Collect and How We Use It</h2>
+      <p>To process orders and provide delivery services effectively, Kaping-Go collects the following information:</p>
+      <ul>
+        <li><strong>Personal &amp; Contact Details:</strong> Name, phone number, and email address for account registration, verification, and order communication.</li>
+        <li><strong>Location &amp; Address Data:</strong> Delivery addresses and precise location coordinates to facilitate accurate pickup and drop-off.</li>
+        <li><strong>Driver Location Data:</strong> Driver location is transmitted only when the driver’s status is set to <strong>ONLINE</strong> or while actively fulfilling an order. Our system only stores the driver's last known position.</li>
+        <li><strong>Uploaded Media:</strong> Menu photos and payment transfer receipts uploaded by users or merchants.</li>
+      </ul>
+
+      <h2>2. Data Sharing and Visibility</h2>
+      <ul>
+        <li><strong>Order Participants Only:</strong> Phone numbers of drivers and customers are displayed exclusively to the parties directly involved in an active order.</li>
+        <li><strong>Secure Media Access:</strong> Menu photos and transfer receipts are stored in secure storage and can only be accessed by the relevant transaction parties and authorized administrators.</li>
+        <li><strong>No Data Selling:</strong> Your data is never sold and is never shared with advertisers or unauthorized third parties.</li>
+      </ul>
+
+      <h2>3. Data Security</h2>
+      <ul>
+        <li><strong>Password Encryption:</strong> All passwords are stored in a cryptographic <strong>hash format</strong> and cannot be viewed by anyone, including Kaping-Go administrators.</li>
+        <li><strong>Protected Storage:</strong> User records and uploaded files are stored on secured servers with strict access controls.</li>
+      </ul>
+
+      <h2>4. Account Deletion and Data Retention</h2>
+      <div class="highlight-box">
+        You can delete your account at any time directly inside the app via <strong>Account → Delete Account</strong> (<em>Akun → Hapus Akun</em>) or through our official account deletion page.
+      </div>
+      <p>
+        Upon account deletion, your personal profile is permanently removed. However, financial transaction records are retained in an <strong>anonymized form</strong> (without personal identity) in accordance with mandatory accounting and bookkeeping regulations.
+      </p>
+
+      <h2>5. Children’s Privacy</h2>
+      <p>
+        Kaping-Go is not intended for anyone under the age of 13. We do not knowingly collect personally identifiable information from children.
+      </p>
+
+      <h2>6. Changes to This Privacy Policy</h2>
+      <p>
+        We may update this Privacy Policy from time to time. Any updates will be posted on this page with a revised update date.
+      </p>
+
+      <h2>7. Contact Us</h2>
+      <p>
+        If you have any questions regarding this Privacy Policy or your personal data, please contact us at:<br />
+        <strong>Email:</strong> <a href="mailto:support@kaping-go.com">support@kaping-go.com</a>
+      </p>
+    </main>
+
+    <!-- INDONESIAN CONTENT -->
+    <main id="content-id" class="hidden">
+      <p>
+        Kebijakan Privasi ini menjelaskan bagaimana <strong>Kaping-Go</strong> mengumpulkan, menggunakan, dan melindungi informasi pribadi pengguna saat menggunakan layanan aplikasi kami.
+      </p>
+
+      <h2>1. Informasi yang Kami Kumpulkan dan Penggunaannya</h2>
+      <p>Untuk memproses pesanan dan menjalankan layanan pengantaran, Kaping-Go mengumpulkan data berikut:</p>
+      <ul>
+        <li><strong>Data Identitas &amp; Kontak:</strong> Nama, nomor HP, dan alamat email untuk pembuatan akun serta komunikasi pesanan.</li>
+        <li><strong>Alamat &amp; Titik Lokasi:</strong> Alamat lengkap serta titik koordinat pengiriman untuk memastikan pengantaran pesanan yang akurat.</li>
+        <li><strong>Lokasi Driver:</strong> Lokasi driver hanya dikirim ke sistem saat driver berstatus <strong>ONLINE</strong> atau sedang menjalankan tugas. Sistem hanya menyimpan posisi terakhir driver.</li>
+        <li><strong>Dokumen &amp; Foto:</strong> Foto menu dan bukti transfer pembayaran yang diunggah ke dalam aplikasi.</li>
+      </ul>
+
+      <h2>2. Pembagian dan Visibilitas Data</h2>
+      <ul>
+        <li><strong>Khusus Pihak Terlibat:</strong> Nomor HP driver dan pelanggan hanya ditampilkan kepada pihak yang terlibat dalam pesanan yang sedang aktif.</li>
+        <li><strong>Akses Penyimpanan Aman:</strong> Foto menu dan bukti transfer disimpan di penyimpanan aman dan hanya dapat diakses oleh pihak terkait dalam transaksi serta admin yang berwenang.</li>
+        <li><strong>Tidak Dijual ke Pihak Ketiga:</strong> Data tidak dijual dan tidak dibagikan ke pengiklan maupun pihak ketiga mana pun.</li>
+      </ul>
+
+      <h2>3. Keamanan Data</h2>
+      <ul>
+        <li><strong>Enkripsi Kata Sandi:</strong> Kata sandi disimpan dalam bentuk <strong>hash</strong> dan tidak dapat dilihat oleh siapa pun, termasuk oleh pihak admin.</li>
+        <li><strong>Penyimpanan Terlindungi:</strong> Seluruh data pengguna dan berkas unggahan disimpan pada server yang dilengkapi perlindungan akses ketat.</li>
+      </ul>
+
+      <h2>4. Penghapusan Akun dan Penyimpanan Catatan Transaksi</h2>
+      <div class="highlight-box">
+        Anda dapat menghapus akun kapan saja di aplikasi melalui menu <strong>Akun → Hapus Akun</strong> atau melalui halaman hapus akun resmi kami.
+      </div>
+      <p>
+        Setelah akun dihapus, identitas pribadi Anda akan dihapus dari sistem. Namun, catatan transaksi keuangan tetap disimpan <strong>tanpa identitas</strong> sesuai kewajiban pembukuan yang berlaku.
+      </p>
+
+      <h2>5. Privasi Anak</h2>
+      <p>
+        Layanan Kaping-Go tidak ditujukan untuk anak di bawah usia 13 tahun. Kami tidak secara sadar mengumpulkan data pribadi dari anak-anak.
+      </p>
+
+      <h2>6. Perubahan Kebijakan Privasi</h2>
+      <p>
+        Kami dapat memperbarui Kebijakan Privasi ini sewaktu-waktu. Setiap perubahan akan ditampilkan pada halaman ini beserta tanggal pembaruan terbaru.
+      </p>
+
+      <h2>7. Hubungi Kami</h2>
+      <p>
+        Jika Anda memiliki pertanyaan terkait Kebijakan Privasi ini, silakan hubungi kami melalui:<br />
+        <strong>Email:</strong> <a href="mailto:support@kaping-go.com">support@kaping-go.com</a>
+      </p>
+    </main>
+
+    <footer>
+      &copy; 2026 Kaping-Go. All rights reserved.
+    </footer>
+  </div>
+
+  <script>
+    function setLang(lang) {
+      const contentEn = document.getElementById('content-en');
